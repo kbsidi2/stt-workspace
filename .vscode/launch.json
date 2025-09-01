@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run: faster_whisper_batch.py",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/faster_whisper_batch.py",
+            "console": "integratedTerminal",
+            "args": []
+        },
+        {
+            "name": "Merge TXT (전체 타임스탬프+내용)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/merge_txt_by_timestamp.py",
+            "args": [
+                "--input-dir",
+                "${workspaceFolder}/audio_files_txt",
+                "--output",
+                "${workspaceFolder}/merged/merged.txt"
+                // "--recursive"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}
